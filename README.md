@@ -7,9 +7,11 @@ TrisalBot is a controller operated robot that drives throughout a house and exte
 [Onshape Link](https://cad.onshape.com/documents/3d1203cc16db38c838dc290e/w/d563f96f26dbfd6be4a294c2/e/9231e5d4316538b8b991594d?renderMode=0&uiState=6b3644d1f3f7649c9cc7f5e3)
 
 **Drivetrain**
+
 <img width="1200" height="803" alt="image" src="https://github.com/user-attachments/assets/b36b51ff-d469-41d9-b16e-a24c90fb71df" />
 
 **Full assembly**
+
 <img width="655" height="688" alt="Screenshot 2026-12-31 at 7 05 21 AM" src="https://github.com/user-attachments/assets/d0099e41-7840-4489-a59a-30586151d274" />
 
 This is a **Design-only** project due to its high cost and knowledge barrier between the prototype and finished product. I'll build it in the future when I have more money and know how to code autonomous movement, adaptive sampling, and AI capabilities so that it could run around talking, speaking morse code, or just other things. Right now I have neither the funds nor the knowledge to build such a robot, so I have just designed it.
