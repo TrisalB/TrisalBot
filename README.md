@@ -3,6 +3,7 @@
   TrisalBot is a controller operated robot that drives throughout a house and extends its central linear actuator to cause general mayhem. The extended actuator delivers rhythmic solenoid taps directly to the ceiling and can be used to wake people up, or send morse code messages upstairs when you feel too lazy to walk up there yourself. All in all it's just an annoying robot designed to make as much noise as possible :)
   Me and my friend both live in the same apartment building, his flat above mine, so it would be cool to send secret morse code messages to him, since I can hear his taps but never tap myself (too short to reach the ceiling). That idea inspired me to design this.
   It has a RPLIDAR sensor in the front to avoid obstacles when driving, and there is a custom designed electronics holder in the center to keep a low center of gravity, and also serve as a base for the linear actuator that rises to make the sounds and stuff. Messages would be fed to the robot before it translates them to morse code to send upstairs. 
+  The translation and motion would be powered by audio sensors providing information to a Raspberry Pi that in turn controls the actuator's taps.
 
 # CAD (Design-only project)
 
